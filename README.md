@@ -1,7 +1,7 @@
 # dsh-ptc-python-win
 
 [![npm version](https://img.shields.io/npm/v/dsh-ptc-python-win)](https://www.npmjs.com/package/dsh-ptc-python-win)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license](https://img.shields.io/badge/license-YKPL--1.0-blue.svg)](LICENSE)
 [![CI](https://github.com/yukitakasama/dsh-ptc-python-win/actions/workflows/ci.yml/badge.svg)](https://github.com/yukitakasama/dsh-ptc-python-win/actions/workflows/ci.yml)
 [![node](https://img.shields.io/badge/node-%E2%89%A520-brightgreen)](https://nodejs.org)
 
@@ -149,10 +149,11 @@ node test/smoke.mjs   # 21 个用例：绑定、并发、错误、超时、编�
 ├── package.json                  # dsh.bundle.patch / dsh.client 指向预设与客户端 bundle
 ├── CHANGELOG.md                  # 版本记录
 ├── LICENSE
+├── LICENSE-MIT                   # 旧版本 MIT 许可
+├── NOTICE                        # 许可范围和旧版本说明
 └── README.md
 ```
 
 ## 许可证
 
-MIT。
-
+[Yukitakasama Public License 1.0（YKPL-1.0）](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE)，以中文正式文本为准。此前版本按 [MIT](LICENSE-MIT) 发布；当前及后续版本按 YKPL 1.0 发布。见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。

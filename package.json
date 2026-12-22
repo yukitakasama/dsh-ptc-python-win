@@ -17,7 +17,10 @@
     "presets",
     "docs",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE-MIT",
+    "NOTICE"
   ],
   "engines": {
     "node": ">=20"
@@ -61,5 +64,5 @@
     "url": "https://github.com/yukitakasama/dsh-ptc-python-win/issues"
   },
   "homepage": "https://github.com/yukitakasama/dsh-ptc-python-win#readme",
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
